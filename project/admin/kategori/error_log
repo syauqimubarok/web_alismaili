@@ -1,0 +1,109 @@
+[04-Feb-2026 05:44:13 UTC] PHP Warning:  require(../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 05:44:13 UTC] PHP Warning:  require(../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 05:44:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 06:06:31 UTC] PHP Warning:  require(../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 06:06:31 UTC] PHP Warning:  require(../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 06:06:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 07:00:16 UTC] PHP Warning:  require(../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 07:00:16 UTC] PHP Warning:  require(../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 07:00:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 07:00:37 UTC] PHP Warning:  require(../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 07:00:37 UTC] PHP Warning:  require(../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 07:00:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 2
+[04-Feb-2026 07:03:56 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:03:56 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:03:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:04:00 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:04:00 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:04:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:10:49 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:10:49 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:10:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:11:04 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:11:04 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:11:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:21:59 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:21:59 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:21:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:23:28 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:23:28 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:23:28 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:30:43 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:30:43 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:30:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:39:12 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:39:12 UTC] PHP Warning:  require(../../auth.php): Failed to open stream: No such file or directory in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:39:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../auth.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 5
+[04-Feb-2026 07:39:54 UTC] PHP Warning:  Undefined variable $conn in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 8
+[04-Feb-2026 07:39:54 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:8
+Stack trace:
+#0 /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php(8): mysqli_query(NULL, 'SELECT * FROM t...')
+#1 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 8
+[04-Feb-2026 07:39:58 UTC] PHP Warning:  Undefined variable $conn in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 8
+[04-Feb-2026 07:39:58 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:8
+Stack trace:
+#0 /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php(8): mysqli_query(NULL, 'SELECT * FROM t...')
+#1 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 8
+[04-Feb-2026 07:43:01 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 7
+[04-Feb-2026 07:43:06 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 7
+[05-Feb-2026 13:06:10 UTC] PHP Warning:  Undefined variable $conn in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 8
+[05-Feb-2026 13:06:10 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:8
+Stack trace:
+#0 /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php(8): mysqli_query(NULL, 'SELECT * FROM t...')
+#1 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 8
+[05-Feb-2026 14:25:24 UTC] PHP Warning:  Undefined variable $conn in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 8
+[05-Feb-2026 14:25:24 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:8
+Stack trace:
+#0 /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php(8): mysqli_query(NULL, 'SELECT * FROM t...')
+#1 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 8
+[05-Feb-2026 14:29:07 UTC] PHP Warning:  Undefined variable $conn in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 8
+[05-Feb-2026 14:29:07 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php:8
+Stack trace:
+#0 /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php(8): mysqli_query(NULL, 'SELECT * FROM t...')
+#1 {main}
+  thrown in /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php on line 8
+[05-Feb-2026 14:37:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'NAMA_USER_DB'@'localhost' (using password: YES) in /home/arinnapr/devsyauqi.my.id/project/admin/koneksi.php:8
+Stack trace:
+#0 /home/arinnapr/devsyauqi.my.id/project/admin/koneksi.php(8): mysqli->__construct('localhost', 'NAMA_USER_DB', Object(SensitiveParameterValue), 'NAMA_DATABASE')
+#1 /home/arinnapr/devsyauqi.my.id/project/admin/kategori/index.php(6): require('/home/arinnapr/...')
+#2 {main}

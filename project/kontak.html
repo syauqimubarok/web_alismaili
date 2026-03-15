@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontak | PPM Al Ismaili</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        .hero {
+            background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+                        url("assets/img/hero.jpg") center/cover no-repeat;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            color: #fff;
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .contact-box {
+            background: #c9f3f1;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        footer {
+            border-top: 1px solid #ddd;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="assets/img/logo.png" width="40" class="me-2">
+            <strong>AL ISMAILI</strong>
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Profil</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Pendaftaran</a></li>
+                <li class="nav-item"><a class="nav-link text-primary fw-bold" href="#">Kontak</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Kontak</h1>
+</section>
+
+<!-- KONTAK -->
+<section class="container my-5">
+    <div class="row g-4 align-items-center">
+
+        <!-- KIRI -->
+        <div class="col-md-4">
+            <div class="contact-box">
+                <div class="mb-4">
+                    <i class="bi bi-envelope fs-2"></i>
+                    <h5 class="mt-2">Email</h5>
+                    <p>alismaili@gmail.com</p>
+                </div>
+
+                <div class="mb-4">
+                    <i class="bi bi-whatsapp fs-2"></i>
+                    <h5 class="mt-2">Whatsapp</h5>
+                    <p>085748023671</p>
+                </div>
+
+                <div>
+                    <i class="bi bi-geo-alt fs-2"></i>
+                    <h5 class="mt-2">Alamat Pondok</h5>
+                    <p>
+                        Ds. Bulubrangsi Kec. Laren Kab. Lamongan <br>
+                        Jawa Timur 62262
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- KANAN -->
+        <div class="col-md-8">
+            <img src="assets/img/poster.jpg" class="img-fluid rounded shadow">
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <h5>PPM AL ISMAILI</h5>
+                <p>
+                    Ds. Bulubrangsi Kec. Laren Kab. Lamongan <br>
+                    Jawa Timur 62262 <br>
+                    📞 085748023671 <br>
+                    ✉️ alismaili@gmail.com
+                </p>
+            </div>
+
+            <div class="col-md-4">
+                <h5>MENU</h5>
+                <ul class="list-unstyled">
+                    <li>Beranda</li>
+                    <li>Profil</li>
+                    <li>Gallery</li>
+                    <li>Pendaftaran</li>
+                    <li>Kontak</li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5>MAPS</h5>
+                <iframe
+                    src="https://www.google.com/maps?q=Lamongan&output=embed"
+                    width="100%" height="200"
+                    style="border:0;" allowfullscreen loading="lazy">
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
